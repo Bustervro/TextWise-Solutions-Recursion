@@ -1,0 +1,14 @@
+{
+  "name": "content-optimizer-recursion",
+  "version": "1.0.0",
+  "description": "Recursive string reversal for ContentOptimizer",
+  "main": "src/reverseString.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Aden Osman",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
